@@ -1,1 +1,6 @@
 # Python-programming-
+
+
+### CDPC TRAINING PYTHON PROGRAMMING COURSE
+### MANAS SAHU
+### 4TH SEM ECE RBU 
